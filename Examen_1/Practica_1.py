@@ -25,3 +25,6 @@ print("Tipo de Variable de Nombre es:", type(Nombre))
 print("Tipo de Variable de Salario es:", type(Salario))
 print("Tipo de Variable de Edad es:", type(Edad))
 print("Tipo de Variable de Compañia es:", type(Compañia))
+dic={"a":1,"b":2,"c":3,"d":4,"e":5}
+print(dic)
+
